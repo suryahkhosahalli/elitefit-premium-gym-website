@@ -17,7 +17,9 @@ For detailed product requirements, design system specifications, and engineering
 
 ## Live Demo
 
-Not yet deployed. Run locally with `npm run dev`.
+## Live Demo
+
+🌐 https://elitefit-premium-gym-website-8xu1bj064-surya-hk-s-projects.vercel.app
 
 ## Screenshots / GIFs
 
